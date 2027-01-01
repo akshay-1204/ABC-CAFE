@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/static/branding/chill-boy-logo.webp"><title>Chill Chapter Cafe</title><link rel="stylesheet" href="/static/css/app.css"></head>
+<body>
+<section id="auth" class="welcome" hidden><img class="welcome-logo" src="/static/branding/chill-boy-logo.webp" alt="Cafe logo">
+<form id="authForm" class="panel auth-card"><h2 id="authTitle">Admin login</h2>
+<label>Username<input name="username" autocomplete="username" required></label>
+<label>Password<input name="password" type="password" required minlength="8" autocomplete="current-password"></label>
+<button type="submit" class="primary full" id="authSubmit">Sign in</button><p id="authError" role="alert"></p>
+<a href="/">Back to home</a></form></section>
+<section id="customerInfo" class="welcome" hidden><img class="welcome-logo" src="/static/branding/chill-boy-logo.webp" alt="Cafe logo">
+<h1>Order at your table</h1><p>Scan the QR code on your table to view the menu and place an order.</p><a href="/">Back to home</a></section>
+<section id="guest" class="guest-page" hidden></section>
+<div id="shell" class="shell" hidden><aside class="sidebar"><div class="side-brand"><img class="side-logo" src="/static/branding/chill-boy-logo.webp" alt="Cafe logo"><small>CAFE POS</small></div><nav id="nav"></nav><a href="/">Home</a></aside>
+<main><header class="topbar"><b id="crumb">Dashboard</b><span class="top-brand"><img src="/static/branding/chill-boy-logo.webp" alt="">Chill Chapter Cafe</span></header><div id="content"></div></main></div>
+<div id="networkProgress" role="status" hidden>Loading</div>
+<section id="printReceipt" aria-label="Printable bill"></section>
+<dialog id="modal"><div id="modalBody"></div></dialog><div id="toast" role="status"></div>
+<script src="/static/js/qr.js" defer></script><script src="/static/js/app.js" defer></script></body></html>
+
